@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panel Admin - Consultas | Patitas App</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <!-- Estilos -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="../css/estilos-admin.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="encabezado">
+      <nav class="navbar navbar-expand-lg custom-bar">
+        <div class="container-fluid navbarra">
+          <a class="navbar-brand" href="../index.html">
+            <img
+              class="logo-imagen"
+              src="../img/vete-logo.png"
+              alt="logo vete"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav menu">
+              <li class="nav-item menu-item dif">
+                <a class="nav-link" href="./consultas.html">Consultas</a>
+              </li>
+              <li class="nav-item menu-item activo dif">
+                <a class="nav-link" href="./historial.html">Historial</a>
+              </li>
+            </ul>
+            <!-- Usuario -->
+            <div class="d-flex align-items-center usuario-navbar">
+              <i class="bi bi-person-circle fs-4 text-light me-2"></i>
+              <span class="text-light fw-semibold">Administrador</span>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Título -->
+    <section class="titulo-pagina container-fluid text-center">
+      <h2>Panel de Administración - Consultas</h2>
+    </section>
+
+    <!-- Contenido -->
+    <section class="contenido-flex py-5">
+      <div class="container-xl contenido p-4 rounded shadow-lg">
+        <!-- Sección de Citas Recibidas -->
+        <section class="mb-5">
+          <h3 class="text-primary mb-3">
+            <i class="bi bi-calendar-check"></i> Citas Recibidas
+          </h3>
+
+          <div class="table-responsive bg-white p-3 rounded shadow-sm">
+            <table class="table table-hover align-middle" id="tablaConsultas">
+              <thead class="table-primary">
+                <tr>
+                  <th>Nombre</th>
+                  <th>Email</th>
+                  <th>Fecha</th>
+                  <th>Servicio</th>
+                  <th>Notas</th>
+                  <th>Estado</th>
+                  <th>Acción</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Aquí se insertan dinámicamente -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Script -->
+    <script src="../js/bootstrap.bundle.min.js"></script>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/consultas.js" defer></script>
+  </body>
+</html>
